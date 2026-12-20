@@ -23,7 +23,7 @@ supabase/migrations/   Datenmodell + Row Level Security (Supabase/Postgres)
 app/                   Flutter-App (Android, iOS, Web)
 ```
 
-### Datenmodell (`supabase/migrations/20261220160000_indizio_core.sql`)
+### Datenmodell (`supabase/migrations/20261220154948_indizio_core.sql`)
 
 - `indizios`: `id` (uuid), `code` (8 Zeichen, eindeutig, unveränderlich), `type`,
   `title`, `summary`, `content` (Blöcke als JSON: Text, Kontakt, Link),
@@ -39,7 +39,7 @@ app/                   Flutter-App (Android, iOS, Web)
 Die bestehenden Tabellen des früheren Prototyps (`locations`, `signage_items`,
 `signs`, `profiles`, `user_roles`) bleiben unverändert.
 
-**Migration anwenden** (noch nicht in Produktion angewendet):
+**Stand:** Alle drei Migrationen sind auf dem Supabase-Projekt angewendet (20.12.2026). Neue Migrationen:
 
 ```bash
 supabase link --project-ref hxuawajebapduxwmgbjh
